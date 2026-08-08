@@ -128,7 +128,7 @@ Crowd-Sourced-Travel-Planner/
 │   ├── src/
 │   │   ├── App.jsx               # React Router route definitions
 │   │   ├── main.jsx              # React DOM entry point
-│   │   ├── pages/                # Login, Registration, CommonPage, Experiences, Trips, Profile, ...
+│   │   ├── pages/                # Login, Registration, HomePage, Experiences, Trips, Profile, ...
 │   │   ├── components/           # Header, Sidebar, ExperienceCard, TripCard
 │   │   ├── layouts/              # Shared page shells
 │   │   ├── helpers/              # ProtectedRoutes, getInitials
